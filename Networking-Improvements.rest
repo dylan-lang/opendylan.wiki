@@ -12,3 +12,8 @@ Low level vs High level APIs
 
 It would be nice to present a platform independent binding of the POSIX socket APIs for use directly without having to use the stream-oriented APIs that we currently have.
 
+IPv6
+----
+
+Once we're using the POSIX APIs, we should make sure that we have solid coverage of IPv6 support, including a sensible set of classes for handling Internet addresses.
+
