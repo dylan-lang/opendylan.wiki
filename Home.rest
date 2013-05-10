@@ -2,14 +2,19 @@ We manage most of our documentation via `Sphinx <http://sphinx-doc.org/>`_, so c
 
 For now, this wiki is an experiment for helping explain how people can contribute to Open Dylan and particular areas where we could use help.
 
-General Areas:
+How You Can Contribute
+======================
+
+General Areas
+-------------
 
 * [[Documentation]]
 * [[Windows Improvements]]
 * [[Generic Function Dispatch Improvements]]
 * [[Debugger Integration]]
 
-Compiler and Language Runtime Work:
+Compiler and Language Runtime Work
+----------------------------------
 
 * [[LLVM Compiler Backend]]
 * [[Floats and Doubles]]
@@ -20,7 +25,8 @@ Compiler and Language Runtime Work:
 * [[Merge Runtimes]]
 * [[Coroutines]]
 
-Platform Portability:
+Platform Portability
+--------------------
 
 * [[FreeBSD x86_64 Port]]
 * [[iOS Port]]
@@ -28,7 +34,8 @@ Platform Portability:
 * [[Emscripten Port]]
 * [[Linux ARM Port]]
 
-Libraries:
+Libraries
+---------
 
 * [[PostgreSQL Client Library]]
 * [[LevelDB Library]]
