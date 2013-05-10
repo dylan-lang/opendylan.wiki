@@ -5,6 +5,8 @@ For now, this wiki is an experiment for helping explain how people can contribut
 How You Can Contribute
 ======================
 
+If you are interested in any of these areas, please talk to us on `IRC <http://opendylan.org/community/#the-dylan-irc-channel>`_ or `our mailing list <http://opendylan.org/community/#mailing-lists>`_.
+
 General Areas
 -------------
 
