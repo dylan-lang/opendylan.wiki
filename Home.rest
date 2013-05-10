@@ -39,9 +39,9 @@ Platform Portability
 Packaging and Installers
 ------------------------
 
-* Mac OS X Packaging
-* Linux Packaging
-* Windows Installer
+* [[Mac OS X Packaging]]
+* [[Linux Packaging]]
+* [[Windows Installer]]
 
 Libraries
 ---------
