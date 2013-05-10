@@ -36,6 +36,13 @@ Platform Portability
 * [[Emscripten Port]]
 * [[Linux ARM Port]]
 
+Packaging and Installers
+------------------------
+
+* Mac OS X Packaging
+* Linux Packaging
+* Windows Installer
+
 Libraries
 ---------
 
