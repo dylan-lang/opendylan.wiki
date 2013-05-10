@@ -2,17 +2,39 @@ We manage most of our documentation via `Sphinx <http://sphinx-doc.org/>`_, so c
 
 For now, this wiki is an experiment for helping explain how people can contribute to Open Dylan and particular areas where we could use help.
 
-* [[Networking Improvements]]
+General Areas:
+
 * [[Documentation]]
-* [[Objective-C Bridge]]
-* [[GTK+ support]]
 * [[Windows Improvements]]
-* [[Python Bridge]]
-* [[Floats and Doubles]]
-* [[SSE Math]]
-* [[Coroutines]]
-* [[LLVM Compiler Backend]]
-* [[Improvements to the Runtime]]
+* [[Generic Function Dispatch Improvements]]
 * [[Debugger Integration]]
 
+Compiler and Language Runtime Work:
 
+* [[LLVM Compiler Backend]]
+* [[Floats and Doubles]]
+* [[SSE Math]]
+* [[Atomics]]
+* [[Type System Improvements]]
+* [[Garbage Collection]]
+* [[Merge Runtimes]]
+* [[Coroutines]]
+
+Platform Portability:
+
+* [[FreeBSD x86_64 Port]]
+* [[iOS Port]]
+* [[Android Port]]
+* [[Emscripten Port]]
+* [[Linux ARM Port]]
+
+Libraries:
+
+* [[PostgreSQL Client Library]]
+* [[LevelDB Library]]
+* [[SQLite Library]]
+* [[Serialization Library]]
+* [[Networking Improvements]]
+* [[Objective-C Bridge]]
+* [[GTK+ support]]
+* [[Python Bridge]]
