@@ -22,4 +22,4 @@ Publish to Dash
 
 We can probably use `doc2dash <https://pypi.python.org/pypi/doc2dash>`_ for at least part of this process.
 
-When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings. <https://github.com/farcaller/DashDoc/blob/master/DashDoc.sublime-settings>`_
+When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings <https://github.com/farcaller/DashDoc/blob/master/DashDoc.sublime-settings>`_.
