@@ -30,7 +30,7 @@ Compiler and Language Runtime Work
 Platform Portability
 --------------------
 
-* [[FreeBSD x86_64 Port]]
+* [[FreeBSD x86-64 Port]]
 * [[iOS Port]]
 * [[Android Port]]
 * [[Emscripten Port]]
