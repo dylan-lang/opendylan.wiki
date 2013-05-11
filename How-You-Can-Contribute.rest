@@ -1,10 +1,5 @@
 We manage most of our documentation via `Sphinx <http://sphinx-doc.org/>`_, so check out our `online docs <http://opendylan.org/documentation/>`_ if that's what you are looking for.
 
-For now, this wiki is an experiment for helping explain how people can contribute to Open Dylan and particular areas where we could use help.
-
-How You Can Contribute
-======================
-
 If you are interested in any of these areas, please talk to us on `IRC <http://opendylan.org/community/#the-dylan-irc-channel>`_ or `our mailing list <http://opendylan.org/community/#mailing-lists>`_.
 
 Many of the projects below require little or no pre-existing knowledge of the Dylan language.
