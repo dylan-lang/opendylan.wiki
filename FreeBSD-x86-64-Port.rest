@@ -1,0 +1,1 @@
+We have previously had a 64 bit version of Open Dylan on FreeBSD. There's also an open `pull request <https://github.com/dylan-lang/opendylan/pull/382>`_ with some work in this area.
