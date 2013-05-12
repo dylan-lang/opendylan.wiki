@@ -1,0 +1,6 @@
+Initially, we'd like a package for `Homebrew <http://mxcl.github.io/homebrew/>`_.
+
+The package should include installing the executables and everything else provided
+in our release distributions.
+
+It would be nice to also generate and install our man pages.
