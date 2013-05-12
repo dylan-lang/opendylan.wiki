@@ -26,6 +26,7 @@ Compiler and Language Runtime Work
 * [[Garbage Collection]]
 * [[Merge Runtimes]]
 * [[Coroutines]]
+* [[Unicode]]
 
 Platform Portability
 --------------------
