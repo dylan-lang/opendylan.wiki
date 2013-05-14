@@ -47,6 +47,7 @@ Packaging and Installers
 Libraries
 ---------
 
+* [[I/O Library]]
 * [[PostgreSQL Client Library]]
 * [[LevelDB Library]]
 * [[SQLite Library]]
