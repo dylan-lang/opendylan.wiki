@@ -3,7 +3,7 @@ There are a few places where we'd like to improve our GC integration.
 Swappable GCs
 -------------
 
-After [[Merge Runtimes]], we'd like to be able to have a flag that can correctly swap between the Boehm GC and the MPS GC.
+After merging Runtimes (see [[Runtime Changes]], we'd like to be able to have a flag that can correctly swap between the Boehm GC and the MPS GC.
 
 This should mostly work already, but there are probably small things broken or in need of repair.
 
