@@ -1,4 +1,4 @@
-We currently have the C run-time in ``sources/dfmc/c-run-time/`` and the HARP run-time in ``sources/lib/run-time``.
+We currently have the C run-time in ``sources/dfmc/c-run-time/`` and the HARP run-time in ``sources/lib/run-time/``.
 
 * The C run-time has better threading primitive implementations.
 * The HARP run-time has better allocator / GC integration.
