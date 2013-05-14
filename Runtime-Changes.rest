@@ -1,3 +1,8 @@
+Our runtime library needs some love.
+
+Merging Runtimes
+----------------
+
 We currently have the C run-time in ``sources/dfmc/c-run-time/`` and the HARP run-time in ``sources/lib/run-time/``.
 
 * The C run-time has better threading primitive implementations.
@@ -14,3 +19,8 @@ The first steps are probably:
 
 * Copy the C run-time's thread primitives over to the HARP back-end and make sure they work.
 * Bring over parts of ``sources/dfmc/c-run-time/run-time.c`` over to the HARP run-time, factor our common or duplicated code and get things to compile.
+
+Installing Multiple Runtime Libraries
+-------------------------------------
+
+In addition to merging the run-times, we want to be able to build and install for multiple platforms at once. For example, on Mac OS X, you would want the run-times for x86-darwin, x86_64-darwin, arm-darwin to all be present for both C and LLVM compiler backends.
