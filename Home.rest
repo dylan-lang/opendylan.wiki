@@ -24,7 +24,7 @@ Compiler and Language Runtime Work
 * [[Atomics]]
 * [[Type System Improvements]]
 * [[Garbage Collection]]
-* [[Merge Runtimes]]
+* [[Runtime Changes]]
 * [[Coroutines]]
 * [[Unicode]]
 
