@@ -27,6 +27,7 @@ Compiler and Language Runtime Work
 * [[Runtime Changes]]
 * [[Coroutines]]
 * [[Unicode]]
+* [[Security]]
 
 Platform Portability
 --------------------
@@ -56,3 +57,4 @@ Libraries
 * [[Objective-C Bridge]]
 * [[GTK+ support]]
 * [[Python Bridge]]
+* [[Cryptography]]
