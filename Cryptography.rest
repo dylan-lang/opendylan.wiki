@@ -1,0 +1,3 @@
+An easy first approach to having cryptography available in Dylan would be to write a binding for the ``Sodium`` library:
+
+http://labs.umbrella.com/2013/03/06/announcing-sodium-a-new-cryptographic-library/
