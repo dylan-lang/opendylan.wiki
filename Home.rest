@@ -58,3 +58,9 @@ Libraries
 * [[GTK+ support]]
 * [[Python Bridge]]
 * [[Cryptography]]
+
+Cleanup
+-------
+
+* [[Strings Library]]
+* [[Property Lists]]
