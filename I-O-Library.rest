@@ -30,11 +30,11 @@ File size and seek limits
 
 The file APIs are specified in terms of ``<integer>`` which is too limited for 32 bit platforms:
 
-````
-define function unix-read
-    (fd :: <integer>, data :: <buffer>, offset :: <integer>, count :: <integer>) => (result :: <integer>)
-define function unix-write
-    (fd :: <integer>, data, offset :: <integer>, count :: <integer>) => (result :: <integer>)
-define function unix-lseek
-    (fd :: <integer>, position :: <integer>, mode :: <integer>) => (position :: <integer>)
-````
+.. code-block:: dylan
+
+    define function unix-read
+        (fd :: <integer>, data :: <buffer>, offset :: <integer>, count :: <integer>) => (result :: <integer>)
+    define function unix-write
+        (fd :: <integer>, data, offset :: <integer>, count :: <integer>) => (result :: <integer>)
+    define function unix-lseek
+        (fd :: <integer>, position :: <integer>, mode :: <integer>) => (position :: <integer>)
