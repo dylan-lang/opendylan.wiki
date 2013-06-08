@@ -8,3 +8,5 @@ Currently, using ``apply()`` results in some code that builds some buffers and h
 * In the case where we know the number of arguments, can we make a more direct invocation of the right thing?
 * Can we use a buffer on the stack instead of the ``apply_buffer`` on the ``TEB``?
 * Can we use ``memcpy`` instead of iterating over the items?
+
+It is worth noting that the HARP backend generates fairly different code for this.
