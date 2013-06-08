@@ -1,0 +1,10 @@
+There are many areas where we can improve the C backend to produce better code.
+
+Function Application
+====================
+
+Currently, using ``apply()`` results in some code that builds some buffers and has a dedicated ``apply_buffer`` on the ``TEB``. This doesn't seem optimal.
+
+* In the case where we know the number of arguments, can we make a more direct invocation of the right thing?
+* Can we use a buffer on the stack instead of the ``apply_buffer`` on the ``TEB``?
+* Can we use ``memcpy`` instead of iterating over the items?
