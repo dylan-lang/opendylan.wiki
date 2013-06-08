@@ -19,6 +19,7 @@ Compiler and Language Runtime Work
 ----------------------------------
 
 * [[LLVM Compiler Backend]]
+* [[C Backend Improvements]]
 * [[Numbers]] -- Improvements to Floats, Doubles, Integers
 * [[SSE Math]]
 * [[Atomics]]
