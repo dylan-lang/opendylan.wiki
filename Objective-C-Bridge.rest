@@ -6,6 +6,13 @@ We need a design for how this should work, preferably informed by other implemen
 
 In Dylan, this may require some compiler support, similar to ``direct-c-ffi`` or the higher level ``c-ffi``.
 
+Some sources of information about the Objective C run-time and other bridges to it:
+
+* `Understanding the Objective-C Runtime <http://cocoasamurai.blogspot.com/2010/01/understanding-objective-c-runtime.html>`_
+* `Objective-C Runtime Programming Guide <https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Introduction/Introduction.html>`_
+* `Objective-C Runtime Reference <https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ObjCRuntimeRef/Reference/reference.html>`_
+* `Clozure CL's Objective C Bridge <http://ccl.clozure.com/manual/chapter14.html>`_
+
 BridgeSupport
 =============
 
