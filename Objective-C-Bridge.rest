@@ -1,17 +1,17 @@
-There is the start of an `Objective C bridge <https://github.com/dylan-foundry/objc-dylan>`_ available.
+There is the start of an `Objective-C bridge <https://github.com/dylan-foundry/objc-dylan>`_ available.
 
 Notably, it lacks support for ``objc_msgSend``.
 
-We need a design for how this should work, preferably informed by other implementations.  Some Common Lisp implementations have Objective C bridges and may be a good place to look.
+We need a design for how this should work, preferably informed by other implementations.  Some Common Lisp implementations have Objective-C bridges and may be a good place to look.
 
 In Dylan, this may require some compiler support, similar to ``direct-c-ffi`` or the higher level ``c-ffi``.
 
-Some sources of information about the Objective C run-time and other bridges to it:
+Some sources of information about the Objective-C run-time and other bridges to it:
 
 * `Understanding the Objective-C Runtime <http://cocoasamurai.blogspot.com/2010/01/understanding-objective-c-runtime.html>`_
 * `Objective-C Runtime Programming Guide <https://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Introduction/Introduction.html>`_
 * `Objective-C Runtime Reference <https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ObjCRuntimeRef/Reference/reference.html>`_
-* `Clozure CL's Objective C Bridge <http://ccl.clozure.com/manual/chapter14.html>`_
+* `Clozure CL's Objective-C Bridge <http://ccl.clozure.com/manual/chapter14.html>`_
 
 BridgeSupport
 =============
@@ -26,7 +26,7 @@ The Objective-C 2.0 run-time supports associating objects via ``objc_getAssociat
 Subclassing and New Methods
 ===========================
 
-The Objective C 2.0 runtime provides enough support to allow Dylan programs to create new subclasses of Objective C classes as well as to expose new method implementations.
+The Objective-C 2.0 run-time provides enough support to allow Dylan programs to create new subclasses of Objective-C classes as well as to expose new method implementations.
 
 Optimizing to use ``objc_msgSend_vtable``
 =========================================
