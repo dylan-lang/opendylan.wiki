@@ -13,6 +13,11 @@ Some sources of information about the Objective-C run-time and other bridges to 
 * `Objective-C Runtime Reference <https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ObjCRuntimeRef/Reference/reference.html>`_
 * `Clozure CL's Objective-C Bridge <http://ccl.clozure.com/manual/chapter14.html>`_
 
+Message Invocation
+==================
+
+To support ``objc_msgSend`` invocations properly, we will probably need a compiler extension similar to ``%call-c-function``, with the corresponding support in DFMC.
+
 BridgeSupport
 =============
 
