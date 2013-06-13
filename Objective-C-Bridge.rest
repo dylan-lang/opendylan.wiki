@@ -21,6 +21,4 @@ Optimizing to use ``objc_msgSend_vtable``
 
 We will need compiler support to do this correctly, but some invocations of ``objc_msgSend`` could, in fact, become invocations of the ``objc_msgSend_vtable*`` functions. The code generated should actually be using ``objc_msgSend_fixup`` in this situation to enable this optimization within the Objective C run-time.
 
-For details, see `[objc explain]: objc_msgSend_vtable`_ by Greg Parker.
-
-.. _[objc explain]: objc_msgSend_vtable:: http://www.sealiesoftware.com/blog/archive/2011/06/17/objc_explain_objc_msgSend_vtable.html
+For details, see `[objc-explain]: objc_msgSend_vtable <http://www.sealiesoftware.com/blog/archive/2011/06/17/objc_explain_objc_msgSend_vtable.html>`_ by Greg Parker.
