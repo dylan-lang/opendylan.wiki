@@ -18,6 +18,11 @@ BridgeSupport
 
 We should be able to have ``melange`` read in BridgeSupport files and generate the appropriate bindings as defined in *interface* files like we do for C APIs.
 
+Associated Objects
+==================
+
+The Objective-C 2.0 run-time supports associating objects via ``objc_getAssociatedObject``, ``objc_setAssociatedObject`` and friends. We need to provide a binding for this as well. This probably will relate to also supporting subclassing.
+
 Subclassing and New Methods
 ===========================
 
