@@ -1,6 +1,3 @@
-We have previously had a 64 bit version of Open Dylan on FreeBSD. There's also an open `pull request <https://github.com/dylan-lang/opendylan/pull/382>`_ with some work in this area.
+We have previously had a 64 bit version of Open Dylan on FreeBSD.
 
-Some changes from what we have now:
-
-* Call it ``x86-64`` like we do for Linux and Windows. We don't want to use ``amd64``.
-* We don't want the hack-stack thing that is in the pull request.
+Most of the work to enable this port to work again has been done, but we need to actually bootstrap it and try it out.
