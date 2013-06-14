@@ -59,6 +59,7 @@ Libraries
 * [[GTK+ support]]
 * [[Python Bridge]]
 * [[Cryptography]]
+* [[DUIM]]
 
 Cleanup
 -------
