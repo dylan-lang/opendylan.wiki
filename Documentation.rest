@@ -20,6 +20,10 @@ Improve PDF Output
 
 This may require changes to `Sphinx`_ as well.  Our API documentation is currently formatted in a pretty specific way in HTML and that isn't handled well in the PDF output.
 
+* Annotations on definitions (like 'Method', 'Function', 'Generic') aren't right aligned.
+* Field lists aren't structured very nicely.
+* The underline that we have under the API names in the HTML is missing in the PDF output.
+
 Improve Sphinx Extension
 ------------------------
 
@@ -31,11 +35,16 @@ The Sphinx extension that we wrote and use for doing Dylan API documentation nee
 Publish to Dash
 ---------------
 
-`Dash`_ is a browser for API documentation. With some work, we can publish our documentation as docsets for Dash.
-
-We can probably use `doc2dash`_ for at least part of this process.
+`Dash`_ is a browser for API documentation. With some work, we can publish our documentation as docsets for Dash. We can probably use `doc2dash`_ for at least part of this process.
 
 When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings`_.
+
+Build Windows Compiled Help
+---------------------------
+
+What's involved in building CHM files from our docs?
+
+* We will need a customized theme with no JavaScript.
 
 .. _Library Reference: http://opendylan.org/documentation/library-reference/
 .. _Sphinx: http://sphinx-doc.org/
