@@ -15,6 +15,19 @@ The ePubs need some love, some of which probably requires improvements to `Sphin
 * Better handling of copyright info.
 * Better CSS / colors / formatting of the text, especially code blocks.
 
+Improve PDF Output
+------------------
+
+This may require changes to `Sphinx`_ as well.  Our API documentation is currently formatted in a pretty specific way in HTML and that isn't handled well in the PDF output.
+
+Improve Sphinx Extension
+------------------------
+
+The Sphinx extension that we wrote and use for doing Dylan API documentation needs some improvements:
+
+* Support ``.. type::`` and a ``type`` role.
+* Move summary text into a ``summary`` keyword, but maintain existing display. This would let us have the summary available via tools once we do JSON output from Sphinx.
+
 Publish to Dash
 ---------------
 
