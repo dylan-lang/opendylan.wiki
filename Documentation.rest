@@ -46,6 +46,24 @@ What's involved in building CHM files from our docs?
 
 * We will need a customized theme with no JavaScript.
 
+Documentation Generation and Extraction
+---------------------------------------
+
+We currently have a way to export skeletal documentation from a library in ``dylan-compiler``. It has some issues:
+
+* Class names are fully scoped in cases where they needn't be. (Especially ``dylan:dylan``.)
+* Type info on init keywords?
+* Separate file per module?
+* How should we best format the signature? (DRM style, current style, etc.)
+* Are ``#rest`` and ``#key`` parameters getting flagged correctly?
+
+We'd also like to one day support extracting textual documentation from the Dylan source code. We currently throw away comments during lexing, so there's some work to do to enable this:
+
+* Don't throw away comments during lexing.
+* Store them with the correct definitions.
+* Be sure they're getting into the DOOD files.
+* Modify the generation tool to take this into account.
+
 .. _Library Reference: http://opendylan.org/documentation/library-reference/
 .. _Sphinx: http://sphinx-doc.org/
 .. _Dash: http://kapeli.com/dash
