@@ -1,7 +1,7 @@
 New Content
 -----------
 
-There's a lot of undocumented or under-documented libraries that should be documented in the `Library Reference <http://opendylan.org/documentation/library-reference/>`_.
+There's a lot of undocumented or under-documented libraries that should be documented in the `Library Reference`_.
 
 Other libraries also need documenting outside of the Library Reference, like the HTTP libraries.
 
@@ -24,6 +24,7 @@ We can probably use `doc2dash`_ for at least part of this process.
 
 When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings`_.
 
+.. _Library Reference: http://opendylan.org/documentation/library-reference/
 .. _Sphinx: http://sphinx-doc.org/
 .. _Dash: http://kapeli.com/dash
 .. _doc2dash: https://pypi.python.org/pypi/doc2dash
