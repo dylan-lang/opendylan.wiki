@@ -29,6 +29,7 @@ Compiler and Language Runtime Work
 * [[Coroutines]]
 * [[Unicode]]
 * [[Security]]
+* [[Signal Handling]]
 
 Platform Portability
 --------------------
