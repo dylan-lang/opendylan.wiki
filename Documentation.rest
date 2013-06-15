@@ -8,7 +8,7 @@ Other libraries also need documenting outside of the Library Reference, like the
 Improve ePubs
 -------------
 
-The ePubs need some love, some of which probably requires improvements to Sphinx itself.  The improvements should include:
+The ePubs need some love, some of which probably requires improvements to `Sphinx`_ itself.  The improvements should include:
 
 * Better title / cover pages.
 * Correct versioning.
@@ -18,8 +18,13 @@ The ePubs need some love, some of which probably requires improvements to Sphinx
 Publish to Dash
 ---------------
 
-`Dash <http://kapeli.com/dash>`_ is a browser for API documentation. With some work, we can publish our documentation as docsets for Dash.
+`Dash`_ is a browser for API documentation. With some work, we can publish our documentation as docsets for Dash.
 
-We can probably use `doc2dash <https://pypi.python.org/pypi/doc2dash>`_ for at least part of this process.
+We can probably use `doc2dash`_ for at least part of this process.
 
-When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings <https://github.com/farcaller/DashDoc/blob/master/DashDoc.sublime-settings>`_.
+When this is done, we should try to get an entry for Dylan added to `the Sublime Text mappings`_.
+
+.. _Sphinx: http://sphinx-doc.org/
+.. _Dash: http://kapeli.com/dash
+.. _doc2dash: https://pypi.python.org/pypi/doc2dash
+.. _the Sublime Text mappings: https://github.com/farcaller/DashDoc/blob/master/DashDoc.sublime-settings
