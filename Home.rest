@@ -61,6 +61,14 @@ Libraries
 * [[Cryptography]]
 * [[DUIM]]
 
+Editor Support
+--------------
+
+* [[Emacs]]
+* [[Vim]]
+* [[Sublime Text]]
+* [[CodeMirror]]
+
 Cleanup
 -------
 
