@@ -1,0 +1,7 @@
+Our timers are currently implemented as primitives, ``primitive-start-timer`` and ``primitive-stop-timer``. These have the problem that they don't allow specifying what type of clock to be used and they're also not currently thread-safe, relying on static global state to store when the timer was started.
+
+We should have a single call that can return a point in time, likely expressed as a pair of seconds and sub-seconds, with the unit of sub-seconds depending on the platform. On our 64 bit platforms, we can readily use nanoseconds, while our 32 bit platforms will probably want to stick with milliseconds.
+
+The only code that uses the existing timer primitives is code for doing basic profiling in ``common-dylan``, so the new timer implementation can live there as well.
+
+It should be possible to specify what type of clock is desired, although the availability of clock types will be platform dependent.  Clock types will probably correspond to the POSIX definitions such as ``CLOCK_MONOTONIC`` and so on.
