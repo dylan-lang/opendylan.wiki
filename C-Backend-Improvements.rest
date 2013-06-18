@@ -10,3 +10,11 @@ Currently, using ``apply()`` results in some code that builds some buffers and h
 * Can we use ``memcpy`` instead of iterating over the items?
 
 It is worth noting that the HARP backend generates fairly different code for this.
+
+Int / Long Mixed
+================
+
+The C run-time uses int and long interchangeably in a number of areas.
+
+* Things like ``vector_size``, ``vector_ref`` and ``vector_ref_setter`` should be using ``size_t``. This will bring a number of additional changes to remove all associated warnings.
+
