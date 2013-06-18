@@ -29,3 +29,8 @@ Warning and Static Analysis with Clang
 ======================================
 
 With a current version of Clang (currently 3.3 or XCode 5), try enabling ``-Weverything`` and the static analysis tools and look at what concerns are raised by Clang.
+
+Thread Safety
+=============
+
+We still use the non-thread-safe versions of some functions, like ``localtime``. In the case of ``localtime``, some refactoring of the code that calls it will be required to be able to use ``localtime_r``.
