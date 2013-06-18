@@ -18,3 +18,9 @@ The C run-time uses int and long interchangeably in a number of areas.
 
 * Things like ``vector_size``, ``vector_ref`` and ``vector_ref_setter`` should be using ``size_t``. This will bring a number of additional changes to remove all associated warnings.
 
+Signal Handling
+===============
+
+The C run-time doesn't do any signal handling like the HARP run-time does. This prevents code using the C back-end from correctly handling division by zero and other errors.
+
+It may be that this should be fixed at the same time as merging the run-times or it could be done in advance of that.
