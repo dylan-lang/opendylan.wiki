@@ -24,3 +24,8 @@ Signal Handling
 The C run-time doesn't do any signal handling like the HARP run-time does. This prevents code using the C back-end from correctly handling division by zero and other errors.
 
 It may be that this should be fixed at the same time as merging the run-times or it could be done in advance of that.
+
+Warning and Static Analysis with Clang
+======================================
+
+With a current version of Clang (currently 3.3 or XCode 5), try enabling ``-Weverything`` and the static analysis tools and look at what concerns are raised by Clang.
