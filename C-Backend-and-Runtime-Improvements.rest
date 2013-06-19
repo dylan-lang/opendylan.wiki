@@ -34,3 +34,13 @@ Thread Safety
 =============
 
 We still use the non-thread-safe versions of some functions, like ``localtime``. In the case of ``localtime``, some refactoring of the code that calls it will be required to be able to use ``localtime_r``.
+
+``primitive_sleep()``
+=====================
+
+``primitive_sleep()`` is implemented in terms of ``sleep()`` rather than ``nanosleep()``.
+
+Old Style Code in Thread Primitives
+===================================
+
+The threading code is using ``ZINT``, ``Z``, and direct bit shifts (``>> 2``) rather than the same thing as the rest of the runtime code.
