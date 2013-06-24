@@ -54,6 +54,7 @@ Libraries
 * [[PostgreSQL Client Library]]
 * [[LevelDB Library]]
 * [[SQLite Library]]
+* [[LibGit2]]
 * [[Serialization Library]]
 * [[Networking Improvements]]
 * [[Objective-C Bridge]]
@@ -61,6 +62,7 @@ Libraries
 * [[Python Bridge]]
 * [[Cryptography]]
 * [[DUIM]]
+* [[uWSGI Binding]]
 
 Editor Support
 --------------
