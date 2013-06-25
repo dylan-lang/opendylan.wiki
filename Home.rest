@@ -63,6 +63,7 @@ Libraries
 * [[Cryptography]]
 * [[DUIM]]
 * [[uWSGI Binding]]
+* [[Logging Library]]
 
 Editor Support
 --------------
