@@ -4,6 +4,7 @@ The overall idea here is:
 * ``<unicode-string>`` should be a defined and only a single encoding, either ``UTF-8`` or ``UCS4``.
 * Sequences of bytes have an encoding associated with them (even if only through intent and not structurally). They must be decoded to get a ``<string>``.
 * We don't want to do things here that other languages haven't done. We shouldn't be dealing with layout issues, graphemes, etc. A ``<string>`` is a sequence of *code points*.
+* ``<byte-string>`` should probably die.
 
 API changes:
 * You can currently copy between a ``<byte-vector>`` and a ``<string>`` (using ``copy-bytes``), but it isn't clear that should be possible.
