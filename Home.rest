@@ -50,6 +50,7 @@ Packaging and Installers
 Libraries
 ---------
 
+* [[Collections Library]]
 * [[I/O Library]]
 * [[PostgreSQL Client Library]]
 * [[LevelDB Library]]
