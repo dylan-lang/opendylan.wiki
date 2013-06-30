@@ -21,7 +21,7 @@ To support ``objc_msgSend`` invocations properly, we will probably need a compil
 BridgeSupport
 =============
 
-We should be able to have ``melange`` read in BridgeSupport files and generate the appropriate bindings as defined in *interface* files like we do for C APIs.
+We should be able to have ``melange`` read in `BridgeSupport`_ files and generate the appropriate bindings as defined in *interface* files like we do for C APIs.
 
 Associated Objects
 ==================
@@ -39,3 +39,5 @@ Optimizing to use ``objc_msgSend_vtable``
 We will need compiler support to do this correctly, but some invocations of ``objc_msgSend`` could, in fact, become invocations of the ``objc_msgSend_vtable*`` functions. The code generated should actually be using ``objc_msgSend_fixup`` in this situation to enable this optimization within the Objective C run-time.
 
 For details, see `[objc-explain]: objc_msgSend_vtable <http://www.sealiesoftware.com/blog/archive/2011/06/17/objc_explain_objc_msgSend_vtable.html>`_ by Greg Parker.
+
+.. _BridgeSupport: http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/BridgeSupport.5.html
