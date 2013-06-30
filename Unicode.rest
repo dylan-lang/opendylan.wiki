@@ -7,10 +7,12 @@ The overall idea here is:
 * ``<byte-string>`` should probably die.
 
 API changes:
+
 * You can currently copy between a ``<byte-vector>`` and a ``<string>`` (using ``copy-bytes``), but it isn't clear that should be possible.
 * Some things are specialized on ``<byte-string>`` which ideally is going away.
 * Is the I/O functionality streams and files sufficient to deal with text and byte buffers being distinct things?
 * What impact will this have on the C-FFI? (Which deals with ``<C-string>`` classes now.)
 
 Other notes:
+
 * Source files and LID files should be defined to be ``UTF-8`` encoded. We should not support alternate encodings for source text.
