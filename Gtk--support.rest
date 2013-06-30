@@ -10,9 +10,10 @@ See also the `reference manual`_
 Melange and gobject-introspection
 =================================
 
-Once we have working `bindings`_ for `gobject-introspection`_, we can use them within `melange`_ to read in a GIR file rather than a C header. This will require work on melange as it doesn't yet support reading in something other than a C header. (Similar work will need to be done for dealing with Bride Support on Mac OS X with the [[Objective C Bridge]].
+Once we have working `bindings`_ for `gobject-introspection`_, we can use them within `melange`_ to read in a GIR file rather than a C header. This will require work on melange as it doesn't yet support reading in something other than a C header. (Similar work will need to be done for dealing with `Bridge Support`_ on Mac OS X with the [[Objective C Bridge]].
 
 .. _bindings: https://github.com/dylan-foundry/gir-dylan/
 .. _gobject-introspection: https://live.gnome.org/GObjectIntrospection/
 .. _reference manual: https://developer.gnome.org/gi/stable/
 .. _melange: https://github.com/dylan-lang/melange/
+.. _Bridge Support: http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/BridgeSupport.5.html
