@@ -7,6 +7,8 @@ This is easy, but when we generate assembler, we need to specify a special bit o
 
 There is a `good write up <http://www.gentoo.org/proj/en/hardened/gnu-stack.xml>`_ of this provided by Gentoo Linux.
 
+**This has been addressed for the 2013.1 release.**
+
 Hashtable attacks
 =================
 
