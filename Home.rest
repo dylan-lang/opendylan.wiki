@@ -65,6 +65,7 @@ Libraries
 * [[DUIM]]
 * [[uWSGI Binding]]
 * [[Logging Library]]
+* [[Color Output]]
 
 Editor Support
 --------------
