@@ -12,6 +12,13 @@ If the Gwydion Dylan repository is added locally as a remote on your Open Dylan 
 The documentation, tests, and release notes should be updated.
 
 
+Stream Locking
+--------------
+
+Currently, the streams library does not provide any automatic thread-safety locking, leaving such issues entirely to the user. Streams should at least be safe to use concurrently, regardless of additional issues such as write/flush atomicity. The (hopefully tiny) overhead is definitely justified. Using a <recursive-lock>, operational atomicity could be achieved with the same lock as thread safety.
+
+* Option #1: Make streams always lock their internal state (like almost anyone else does).
+* Option #2: Provide a locking wrapper stream class. (this would have to be used by standard-io to be useful). This is more of a hacky workaround.
 
 Simplifying Module Imports
 --------------------------
