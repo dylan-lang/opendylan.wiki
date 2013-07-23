@@ -15,10 +15,10 @@ These are areas where most developers, even Dylan beginners, should be able to h
 * [[Documentation]]
 * [[Windows Improvements]]
 
-Compiler/Runtime Work
----------------------
+Compiler and Runtime
+--------------------
 
-This section is for lowlevel tasks that require significant system engineering expertise.
+This section is for lowlevel tasks that require significant system engineering expertise. If you're looking for a challenge then these are for you.
 
 * [[Generic Function Dispatch Improvements]]
 * [[Debugger Integration]]
@@ -38,7 +38,7 @@ This section is for lowlevel tasks that require significant system engineering e
 Platform Portability
 --------------------
 
-Port Open Dylan to a new platform or fix an existing port, learning all you'll ever need to know about Dylan in the process.
+Port Open Dylan to a new platform or fix an existing port, getting deeply familiar with the environment in the process.
 
 * [[FreeBSD x86-64 Port]]
 * [[iOS Port]]
@@ -49,12 +49,16 @@ Port Open Dylan to a new platform or fix an existing port, learning all you'll e
 Packaging and Installers
 ------------------------
 
+Help make Dylan more accessible by packaging it for your system distribution.
+
 * [[Mac OS X Packaging]]
 * [[Linux Packaging]]
 * [[Windows Installer]]
 
 Libraries
 ---------
+
+Help maintain existing libraries or join the effort to create new ones.
 
 * [[Collections Library]]
 * [[I/O Library]]
@@ -77,6 +81,8 @@ Libraries
 Editor Support
 --------------
 
+Improve support for Dylan in your editor of choice.
+
 * [[Emacs]]
 * [[Vim]]
 * [[Sublime Text]]
@@ -84,6 +90,8 @@ Editor Support
 
 Cleanup
 -------
+
+Various kinds of cleanup tasks that nobody got around to yet.
 
 * [[Strings Library]]
 * [[Property Lists]]
