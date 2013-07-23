@@ -1,5 +1,14 @@
 Some ideas for improving the I/O library...
 
+Fix the "llseek issue"
+----------------------
+
+Currently, when streams are under heavy unlocked (and thus actually unsafe) load, the io library sometimes runs into a code path where it executes llseek on a non-positionable stream. The corresponding code path runs through the function force-buffer.
+
+This should be fixed. I am unsure how and if it would still be a problem with proper locking.
+
+Reproduction of this is fairly straight-forward. Start a bunch of threads and write to stdout a lot. It'll crash.
+
 Improved ``format``
 -------------------
 
