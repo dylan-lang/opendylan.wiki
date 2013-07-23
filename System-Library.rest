@@ -5,17 +5,17 @@ We could use a method for determining the number of CPUs / cores available on a 
 
 For Windows, this is pretty much:
 
-````c
-SYSTEM_INFO info;
-GetSystemInfo(&info);
+.. code-block:: c
 
-return info.dwNumberOfProcessors;
-````
+    SYSTEM_INFO info;
+    GetSystemInfo(&info);
+
+    return info.dwNumberOfProcessors;
 
 And for Linux and Mac OS X:
 
-````c
-return sysconf(_SC_NPROCESSORS_ONLN);
-````
+.. code-block:: c
+
+    return sysconf(_SC_NPROCESSORS_ONLN);
 
 Something else is likely needed for FreeBSD.
