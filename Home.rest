@@ -10,14 +10,18 @@ Many of the projects below require little or no pre-existing knowledge of the Dy
 General Areas
 -------------
 
+These are areas where most developers, even Dylan beginners, should be able to help out.
+
 * [[Documentation]]
 * [[Windows Improvements]]
+
+Compiler/Runtime Work
+---------------------
+
+This section is for lowlevel tasks that require significant system engineering expertise.
+
 * [[Generic Function Dispatch Improvements]]
 * [[Debugger Integration]]
-
-Compiler and Language Runtime Work
-----------------------------------
-
 * [[LLVM Compiler Backend]]
 * [[C Backend and Runtime Improvements]]
 * [[Numbers]] -- Improvements to Floats, Doubles, Integers
@@ -33,6 +37,8 @@ Compiler and Language Runtime Work
 
 Platform Portability
 --------------------
+
+Port Open Dylan to a new platform or fix an existing port, learning all you'll ever need to know about Dylan in the process.
 
 * [[FreeBSD x86-64 Port]]
 * [[iOS Port]]
