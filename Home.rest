@@ -77,6 +77,7 @@ Help maintain existing libraries or join the effort to create new ones.
 * [[uWSGI Binding]]
 * [[Logging Library]]
 * [[Color Output]]
+* [[Testworks]]
 
 Editor Support
 --------------
