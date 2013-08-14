@@ -12,3 +12,8 @@ Color Output
 ------------
 
 It would be nice if failures / errors were reported in red when the output stream is a terminal / console.
+
+Documentation
+-------------
+
+"Specs" style tests are currently not documented at all.
