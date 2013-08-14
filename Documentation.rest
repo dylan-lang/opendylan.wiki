@@ -5,6 +5,11 @@ There's a lot of undocumented or under-documented libraries that should be docum
 
 Other libraries also need documenting outside of the Library Reference, like the HTTP libraries.
 
+Cheat Sheets
+------------
+
+* Table operations
+
 Improve ePubs
 -------------
 
