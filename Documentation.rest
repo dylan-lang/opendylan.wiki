@@ -9,6 +9,7 @@ Cheat Sheets
 ------------
 
 * Table operations
+* Exception handling (``block/exception`` and ``let handler``)
 
 Improve ePubs
 -------------
