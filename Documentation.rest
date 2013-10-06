@@ -11,6 +11,7 @@ Cheat Sheets
 * Table operations
 * Exception handling (``block/exception`` and ``let handler``)
 * String formatting operations
+* Testworks
 
 Improve ePubs
 -------------
