@@ -88,6 +88,7 @@ Improve support for Dylan in your editor of choice.
 * [[Vim]]
 * [[Sublime Text]]
 * [[CodeMirror]]
+* [[Gedit]]
 
 Cleanup
 -------
