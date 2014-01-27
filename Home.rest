@@ -33,7 +33,6 @@ This section is for lowlevel tasks that require significant system engineering e
 * [[Coroutines]]
 * [[Unicode]]
 * [[Security]]
-* [[Timer Management]]
 
 Platform Portability
 --------------------
