@@ -1,13 +1,5 @@
 Testworks is our testing framework.
 
-Surefire Output
----------------
-
-Surefire output is how we will be integrating test results with Jenkins. Surefire output is used by 
-
-* Test more extensively.
-* It doesn't currently work with "specs" style test suites.
-
 Color Output
 ------------
 
