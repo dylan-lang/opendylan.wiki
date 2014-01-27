@@ -18,8 +18,9 @@ Message Invocation
 
 To support ``objc_msgSend`` invocations properly, we will probably need a compiler extension similar to ``%call-c-function``, with the corresponding support in DFMC.
 
-Relevant places to look at for how ``%call-c-function`` works are the references to ``<&c-function>`` in:
+Relevant places to look at for how ``%call-c-function`` works are the references to ``%call-c-function`` and ``<&c-function>`` in:
 
+* ``sources/dfmc/conversion/convert-c-ffi.dylan``
 * ``sources/dfmc/modeling/c-function-models.dylan``
 * ``sources/dfmc/back-end/emit-object.dylan``
 * ``sources/dfmc/back-end/heaps.dylan``
