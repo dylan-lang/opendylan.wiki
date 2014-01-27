@@ -1,14 +1,5 @@
 Some ideas for improving the I/O library...
 
-Fix the "llseek issue"
-----------------------
-
-Currently, when streams are under heavy unlocked (and thus actually unsafe) load, the io library sometimes runs into a code path where it executes llseek on a non-positionable stream. The corresponding code path runs through the function force-buffer.
-
-This should be fixed. I am unsure how and if it would still be a problem with proper locking.
-
-Reproduction of this is fairly straight-forward. Start a bunch of threads and write to stdout a lot. It'll crash.
-
 Improved ``format``
 -------------------
 
@@ -20,14 +11,6 @@ If the Gwydion Dylan repository is added locally as a remote on your Open Dylan 
 
 The documentation, tests, and release notes should be updated.
 
-
-Stream Locking
---------------
-
-Currently, the streams library does not provide any automatic thread-safety locking, leaving such issues entirely to the user. Streams should at least be safe to use concurrently, regardless of additional issues such as write/flush atomicity. The (hopefully tiny) overhead is definitely justified. Using a <recursive-lock>, operational atomicity could be achieved with the same lock as thread safety.
-
-* Option #1: Make streams always lock their internal state (like almost anyone else does).
-* Option #2: Provide a locking wrapper stream class. (this would have to be used by standard-io to be useful). This is more of a hacky workaround.
 
 Simplifying Module Imports
 --------------------------
@@ -43,8 +26,8 @@ The modules involved here are:
 
 Proposals in this area are welcome.
 
-* Proposal #1: The format-out library should provide a corresponding flush-out function. This eliminates the need for standard-io and streams for most people.
-* Proposal #2: Provide a message-out function or similar that combines format-out and force-out. This covers 90% of format-out usages and would also be able to lock the stream properly.
+* Proposal #1: The format-out library should provide a corresponding flush-out function. This eliminates the need for standard-io and streams for most people. *This has been implemented.*
+* Proposal #2: Provide a message-out function or similar that combines format-out and force-out. This covers 90% of format-out usages.
 
 File size and seek limits
 -------------------------
