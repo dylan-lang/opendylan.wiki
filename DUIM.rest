@@ -5,7 +5,7 @@ Improve Windows Support
 
 The current Windows rendering backend looks like Windows 2000.
 
-* Use the theming utilities to correctly set up dialogs and widgets so that the colors aren't wrong.
+* Use the theming utilities to correctly set up dialogs and widgets so that the colors aren't wrong. See `issue 312`_.
 * Improve spacing and layout in general for modern displays.
 
 GTK+ Support
@@ -24,3 +24,5 @@ Other Backends
 * Is it worth bringing back the Motif, Postscript or other backends?
 * Is it worth writing an OpenGL backend so that DUIM can be used in OpenGL-based applications, like games?
 * iOS or Android?
+
+.. _issue 312: https://github.com/dylan-lang/opendylan/issues/312

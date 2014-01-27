@@ -3,13 +3,15 @@ There are some improvements that we can make on Windows.
 Look correct on Windows XP and later
 ====================================
 
-See `issue 312`_.
+See `issue 312`_ and [[DUIM]].
 
 Include PellesC into the releases
 =================================
 
 If we bundle `PellesC`_ with our releases, we could get away
 with a much improved first time experience on Windows.
+
+See [[Windows Installer]].
 
 Be able to build everything with PellesC
 ========================================
