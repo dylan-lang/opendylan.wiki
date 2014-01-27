@@ -13,6 +13,11 @@ GTK+ Support
 
 Once [[GTK+ Support]] is in place, look at reviving the old GTK+ DUIM backend and getting it to work again.
 
+Cocoa Backend
+=============
+
+Once [[Objective-C Bridge]] is in place, we can look at creating a new DUIM backend based on Cocoa to have a native experience on Mac OS X.
+
 Other Backends
 ==============
 
