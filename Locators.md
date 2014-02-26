@@ -72,3 +72,109 @@ It might actually be easy to implement a replacement for someone with a solid un
 16:24 < cgay> http://colabti.org/irclogger/irclogger_log/dylan?date=2013-08-21#l36
 16:25 < prom> it took me a while to figure out. i think this is a case of somewhat dylan-typical "over-idealization of a prototype".
 ```
+
+Some API sketching:
+
+```
+
+/**
+ * Platform-independent filesystem path abstraction
+ */
+
+define abstract sealed primary class <path> (<object>)
+end class;
+
+define sealed primary class <posix-path> (<path>)
+end class;
+
+define sealed primary class <windows-path> (<path>)
+end class;
+
+
+/**
+ * True if the path is independent of the working directory
+ *
+ * POSIX: path must start with "/" or a "~" construct
+ * Windows: path must start with a drive letter
+ */
+define generic path-absolute?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * True if the path depends on the working directory
+ *
+ * Any path that is not absolute is relative.
+ */
+define generic path-relative?(path :: <path>)
+  => (is? :: <boolean>);
+
+
+/**
+ * Converts the given path to a file: protocol URI
+ */
+define generic path-as-uri(path :: <path>)
+  => (uri :: <uri>);
+
+/**
+ * Converts the given URI to a path
+ *
+ * The given URI must use the "file:" protocol.
+ */
+define generic uri-as-path(uri :: <uri>)
+  => (path :: <path>);
+
+
+/**
+ * Resolves the given path using the working directory
+ */
+define generic resolve-path(path :: <path>)
+  => (resolved :: <path>);
+
+define generic canonicalize-path(path :: <path>)
+ => (canonical :: <path>);
+
+
+/**
+ * Is the given file visible to the user?
+ *
+ * On POSIX files are hidden if their name starts with a ".", so we can decide without I/O.
+ *
+ * On Windows there is a flag for this in the filesystem, so this needs to stat the file.
+ */
+define generic file-hidden?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * Does the indicated object exist?
+ */
+define generic file-exists?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * True if the indicated object exists and is a device
+ */
+define generic file-device?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * True if the indicated object exists and is a directory
+ */
+define generic file-directory?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * True if the indicated object exists and is a file
+ */
+define generic file-file?(path :: <path>)
+  => (is? :: <boolean>);
+
+/**
+ * True if the indicated object exists and is a link
+ */
+define generic file-link?(path :: <path>)
+  => (is? :: <boolean>);
+
+
+define generic create-directory(path :: <path>, #key recursive? :: <boolean> = #f)
+  => ();
+```
