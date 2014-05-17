@@ -12,6 +12,11 @@ BridgeSupport
 
 We should be able to parse `BridgeSupport`_ files and generate bindings for the Apple frameworks.
 
+Data Structure Bridging
+=======================
+
+We need a way to bridge Objective C and Core Foundation types such as NSString, NSArray, NSDictionary with their Dylan equivalents, or at least to provide simple ways to access them.
+
 Optimizing to use ``objc_msgSend_vtable``
 =========================================
 
