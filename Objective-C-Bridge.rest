@@ -1,11 +1,5 @@
 There is the start of an `Objective-C bridge <https://github.com/dylan-foundry/objc-dylan>`_ available.
 
-Notably, it lacks support for ``objc_msgSend``.
-
-We need a design for how this should work, preferably informed by other implementations.  Some Common Lisp implementations have Objective-C bridges and may be a good place to look.
-
-In Dylan, this may require some compiler support, similar to ``direct-c-ffi`` or the higher level ``c-ffi``.
-
 Some sources of information about the Objective-C run-time and other bridges to it:
 
 * `Understanding the Objective-C Runtime <http://cocoasamurai.blogspot.com/2010/01/understanding-objective-c-runtime.html>`_
@@ -13,38 +7,10 @@ Some sources of information about the Objective-C run-time and other bridges to 
 * `Objective-C Runtime Reference <https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/ObjCRuntimeRef/Reference/reference.html>`_
 * `Clozure CL's Objective-C Bridge <http://ccl.clozure.com/manual/chapter14.html>`_
 
-Message Invocation
-==================
-
-To support ``objc_msgSend`` invocations properly, we will probably need a compiler extension similar to ``%call-c-function``, with the corresponding support in DFMC.
-
-Relevant places to look at for how ``%call-c-function`` works are the references to ``%call-c-function`` and ``<&c-function>`` in:
-
-* ``sources/dfmc/conversion/convert-c-ffi.dylan``
-* ``sources/dfmc/modeling/c-function-models.dylan``
-* ``sources/dfmc/back-end/emit-object.dylan``
-* ``sources/dfmc/back-end/heaps.dylan``
-* ``sources/dfmc/c-back-end/c-emit-c-computation.dylan``
-* ``sources/dfmc/c-linker/c-link-c-object.dylan``
-* ``sources/dfmc/debug-back-end/c-debug.dylan``
-* ``sources/dfmc/flow-graph/dfm-copier.dylan``
-
 BridgeSupport
 =============
 
-We should be able to have ``melange`` read in `BridgeSupport`_ files and generate the appropriate bindings as defined in *interface* files like we do for C APIs.
-
-Alternatively, we can do something like `gir-dylan`_ does for GTK+ rather than building upon melange.
-
-Associated Objects
-==================
-
-The Objective-C 2.0 run-time supports associating objects via ``objc_getAssociatedObject``, ``objc_setAssociatedObject`` and friends. We need to provide a binding for this as well. This probably will relate to also supporting subclassing.
-
-Subclassing and New Methods
-===========================
-
-The Objective-C 2.0 run-time provides enough support to allow Dylan programs to create new subclasses of Objective-C classes as well as to expose new method implementations.
+We should be able to parse `BridgeSupport`_ files and generate bindings for the Apple frameworks.
 
 Optimizing to use ``objc_msgSend_vtable``
 =========================================
@@ -54,4 +20,3 @@ We will need compiler support to do this correctly, but some invocations of ``ob
 For details, see `[objc-explain]: objc_msgSend_vtable <http://www.sealiesoftware.com/blog/archive/2011/06/17/objc_explain_objc_msgSend_vtable.html>`_ by Greg Parker.
 
 .. _BridgeSupport: http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/BridgeSupport.5.html
-.. _gir-dylan: https://github.com/dylan-foundry/gir-dylan
