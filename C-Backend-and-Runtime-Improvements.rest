@@ -11,6 +11,11 @@ Currently, using ``apply()`` results in some code that builds some buffers and h
 
 It is worth noting that the HARP backend generates fairly different code for this.
 
+``MV_SPILL``
+============
+
+``MV_SPILL`` spills to the heap but could spill to the stack. This would eliminate some GC load as well.
+
 Int / Long Mixed
 ================
 
@@ -44,8 +49,3 @@ Old Style Code in Thread Primitives
 ===================================
 
 The threading code is using ``ZINT``, ``Z``, and direct bit shifts (``>> 2``) rather than the same thing as the rest of the runtime code.
-
-``MV_SPILL``
-============
-
-``MV_SPILL`` spills to the heap but could spill to the stack. This would eliminate some GC load as well.
