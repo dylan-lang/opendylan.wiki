@@ -40,3 +40,21 @@ GSOC SBCL / Unicode project
 ---------------------------
 
 The work being done for the SBCL / Unicode project for GSOC (2014) is currently in https://github.com/krzysz00/sbcl/tree/unicode-algorithms. The important files are ``tools-for-build/ucd.lisp``, ``src/code/target-{char,unicode}.lisp`` and ``tests/unicode*``.
+
+Limiting ``<unicode-character>`` to 32 bits
+-------------------------------------------
+
+When we limit the size of ``<unicode-character>`` to 32 bits, we'll have to revisit some code that deals with repeated slots and limited vectors.
+
+In the HARP backend, there is some code like this::
+
+  let op--slot-element =
+    select(repeated-representation-size(type))
+      1 => op--byte-element;
+      2 => op--double-byte-element;
+      otherwise => op--repeated-slot-element;
+    end select;
+
+We'll need to fix that and look for similar code and issues in the generic DFMC code as well as the C and LLVM backends.
+
+We may also have to update the implementations of ``primitive-unicode-character-as-raw`` to extend the value to a word sized value for the raw object. (See the LLVM implementation of ``primitive-byte-character-as-raw``.)
