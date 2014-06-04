@@ -35,6 +35,8 @@ While we work out the above, there's a good bit of work that can be done initial
 * Make ``<unicode-character>`` be limited to a 32 bit sized value where we can rather than word-sized. (This is important for 64 bit platforms, but is less important in the short term than just getting the algorithms working.)
 * Implement the Unicode algorithms in the ``strings`` library and the core runtime as appropriate.  We can look at some code from Common Lisp that is being done for the GSOC this year.  See notes below about this.
 * Improve our test coverage of Unicode stuff. (This can partially borrow from the GSOC work below.)
+* Figure out what encoders and decoders should look like. Write a UTF-8 encoder / decoder. Write other encoders (like UTF-16). See additional notes below.
+* Make streams work well with encoders. (Not sure what that means.)
 
 GSOC SBCL / Unicode project
 ---------------------------
@@ -58,3 +60,13 @@ In the HARP backend, there is some code like this::
 We'll need to fix that and look for similar code and issues in the generic DFMC code as well as the C and LLVM backends.
 
 We may also have to update the implementations of ``primitive-unicode-character-as-raw`` to extend the value to a word sized value for the raw object. (See the LLVM implementation of ``primitive-byte-character-as-raw``.)
+
+Encoders and Decoders
+---------------------
+
+These should supoort translating between ``<character>`` / ``<string>`` and ``<byte-vector>``. However, there are some other concerns:
+
+* Some things use ``<buffer>`` rather than ``<byte-vector>``. Does that matter?
+* We may (eventually?) need ``-into!`` variants  to reduce data copying.
+* Streams should have a single encoding.
+* We should default many things to UTF-8.
