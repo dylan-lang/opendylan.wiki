@@ -64,7 +64,7 @@ We may also have to update the implementations of ``primitive-unicode-character-
 Encoders and Decoders
 ---------------------
 
-These should supoort translating between ``<character>`` / ``<string>`` and ``<byte-vector>``. However, there are some other concerns:
+These should support translating between ``<character>`` / ``<string>`` and ``<byte-vector>``. However, there are some other concerns:
 
 * Some things use ``<buffer>`` rather than ``<byte-vector>``. Does that matter?
 * We may (eventually?) need ``-into!`` variants  to reduce data copying.
