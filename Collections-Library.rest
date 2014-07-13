@@ -23,3 +23,9 @@ Persistent collections
 This is a placeholder for a more extensive writeup about having something like the Clojure collections available in Dylan.
 
 .. _documentation of the collection-extensions library: http://www.cs.cmu.edu/~gwydion/dylan-release/docs/maker-out/COLLEC~1.htm
+
+Other
+=====
+
+* Substrings that share structure with other strings (there's a start in the http repo)
+* Ropes
