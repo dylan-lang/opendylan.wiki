@@ -1,0 +1,1 @@
+Some work has been done here: https://github.com/dylan-foundry/serialization
