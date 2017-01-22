@@ -1,1 +1,3 @@
 This is in progress.
+
+There's a bit of interest for the port, see http://stackoverflow.com/questions/41538900/install-open-dylan-on-arm-architecture
