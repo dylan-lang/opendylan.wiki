@@ -83,11 +83,12 @@ Editor Support
 
 Improve support for Dylan in your editor of choice.
 
-* [[Emacs]]
+* Emacs: https://github.com/dylan-lang/dylan-mode
 * [[Vim]]
 * [[Sublime Text]]
 * [[CodeMirror]]
 * [[Gedit]]
+* VSCode: https://github.com/dylan-lang/vscode-dylan
 
 Cleanup
 -------
