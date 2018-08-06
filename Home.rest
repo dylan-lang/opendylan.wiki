@@ -37,7 +37,7 @@ This section is for lowlevel tasks that require significant system engineering e
 Tooling
 -------
 
-* [[Kythe Indexer]] Add Dylan support to `Google's open sourced Kythe indexer <https://xrefs-dot-kythe-repo.appspot.com>`_. Requires augmenting the compiler to output data in the right format, or possibly implementing a post-processing step that transforms the compiler databases.
+* [[Kythe Indexer]] Add Dylan support to `Google's open sourced Kythe indexer <https://xrefs-dot-kythe-repo.appspot.com>`_. Requires augmenting the compiler to output data in the right format, or possibly implementing a post-processing step that transforms the compiler databases. I *think* dfmc/browser-support has the APIs for this info.
 * [[Package Manager]] ``dylan get --version=2.0 some.lib.from.the.intarwebz``, ``dylan build my.package``, etc
 
 Platform Portability
