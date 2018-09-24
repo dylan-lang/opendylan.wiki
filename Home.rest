@@ -83,6 +83,7 @@ Help maintain existing libraries or join the effort to create new ones.
 * [[Logging Library]]
 * [[Color Output]]
 * [[Testworks]]
+* [[Object Differ]] -- could be part of Testworks, or not.
 
 Editor Support
 --------------
