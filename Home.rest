@@ -37,8 +37,9 @@ This section is for lowlevel tasks that require significant system engineering e
 Tooling
 -------
 
-* [[Kythe Indexer]] Add Dylan support to `Google's open sourced Kythe indexer <https://xrefs-dot-kythe-repo.appspot.com>`_. Requires augmenting the compiler to output data in the right format, or possibly implementing a post-processing step that transforms the compiler databases. I *think* dfmc/browser-support has the APIs for this info.
-* [[Package Manager]] ``dylan get --version=2.0 some.lib.from.the.intarwebz``, ``dylan build my.package``, etc
+* [[Kythe Indexer]] Add Dylan support to `Google's open sourced Kythe indexer <https://kythe.io>`_. Requires augmenting the compiler to output data in the right format, or possibly implementing a post-processing step that transforms the compiler databases. I *think* dfmc/browser-support has the APIs for this info.
+* [[Bazel build system]] Add Dylan support to `Google's open sourced Bazel build system <https://bazel.build/>`_
+* [[Package Manager]] The `pacman <https://github.com/dylan-lang/pacman>`_ library and related libraries `pacman-catalog <https://github.com/dylan-lang/pacman-catalog>`_ and `dylan-tool <https://github.com/dylan-lang/dylan-tool>`_ have been started but there is much work to be done.
 
 Platform Portability
 --------------------
@@ -84,6 +85,7 @@ Help maintain existing libraries or join the effort to create new ones.
 * [[Color Output]]
 * [[Testworks]]
 * [[Object Differ]] -- could be part of Testworks, or not.
+* [[TomL config language]]
 
 Editor Support
 --------------
